@@ -351,7 +351,7 @@ const styles = StyleSheet.create({
   contactsBtn: {
   flexDirection: "row",
   gap: 10,
-  marginTop: 15,
+  marginTop: 10,
   marginBottom: 10,
   padding: 15,
   width: "85%",
